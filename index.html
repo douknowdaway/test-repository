@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Connection Test</title>
+  <style>
+    :root { color-scheme: dark; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 24px;
+      color: #e8edf7; background: radial-gradient(circle at 50% 0, #24345b, #10131e 55%);
+    }
+    main {
+      width: min(620px, 100%); padding: 32px; border: 1px solid #3b4b70;
+      border-radius: 18px; background: #171d2bcc; box-shadow: 0 24px 80px #0008;
+    }
+    .tag { color: #8ee6bd; letter-spacing: .12em; font-size: .75rem; }
+    h1 { margin: 12px 0; font-size: clamp(2rem, 7vw, 3.2rem); }
+    p { color: #b8c3d9; line-height: 1.65; }
+    button {
+      margin-top: 12px; padding: 12px 18px; border: 0; border-radius: 9px;
+      color: #101820; background: #8ee6bd; font: inherit; font-weight: 800; cursor: pointer;
+    }
+    button:hover { filter: brightness(1.1); transform: translateY(-1px); }
+    #result { min-height: 1.5em; margin-top: 18px; color: #8ee6bd; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #34405a; color: #8491aa; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">REPOSITORY CONNECTION TEST / 001</div>
+    <h1>It works.</h1>
+    <p>This page was created directly in <strong>douknowdaway/test-repository</strong> to test GitHub access.</p>
+    <p>Click the button to run a tiny bit of JavaScript. If the message changes, the page is working too.</p>
+    <button id="test" type="button">Run the test</button>
+    <div id="result" aria-live="polite">Waiting for input...</div>
+    <footer>Made with HTML, CSS, JavaScript, and one successful GitHub commit.</footer>
+  </main>
+  <script>
+    document.querySelector("#test").addEventListener("click", () => {
+      document.querySelector("#result").textContent = "SUCCESS — JavaScript is alive. ✓";
+    });
+  </script>
+</body>
+</html>
